@@ -1,53 +1,87 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aspect Ratio Calculator</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <main class="card">
-    <h1>Aspect Ratio Calculator</h1>
-    <p class="muted">Enter the width and height of your image to get its aspect ratio.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aspect Ratio Calculator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Aspect Ratio Calculator</h1>
+      <p class="muted">
+        Enter the width and height of your image to get its aspect ratio.
+      </p>
 
-    <div class="grid">
-      <label>Width (pixels)
-        <input id="width" type="number" min="0" step="any" value="1920" inputmode="decimal">
-      </label>
-      <label>Height (pixels)
-        <input id="height" type="number" min="0" step="any" value="1080" inputmode="decimal">
-      </label>
-    </div>
-
-    <section class="result" aria-live="polite">
-      <div class="result-label">Aspect ratio</div>
-      <div id="ratio" class="result-value">–</div>
-      <div id="details" class="muted"></div>
-      <button id="copy" type="button">Copy ratio</button>
-    </section>
-
-    <section class="panel">
-      <h2>Live Shape Visualizer</h2>
-      <p class="muted">See how this ratio looks in real time:</p>
-      <div class="stage">
-        <div id="shape" class="shape"><span id="shapeLabel"></span></div>
-      </div>
-    </section>
-
-    <section class="panel">
-      <h2>Resize at the same ratio</h2>
-      <p class="muted">Type a new width or height and the other is calculated.</p>
       <div class="grid">
-        <label>New width (pixels)
-          <input id="newWidth" type="number" min="0" step="any" inputmode="decimal">
+        <label
+          >Width (pixels)
+          <input
+            id="width"
+            type="number"
+            min="0"
+            step="any"
+            value="1920"
+            inputmode="decimal"
+          />
         </label>
-        <label>New height (pixels)
-          <input id="newHeight" type="number" min="0" step="any" inputmode="decimal">
+        <label
+          >Height (pixels)
+          <input
+            id="height"
+            type="number"
+            min="0"
+            step="any"
+            value="1080"
+            inputmode="decimal"
+          />
         </label>
       </div>
-    </section>
-  </main>
-  <script src="script.js"></script>
-</body>
+
+      <section class="result" aria-live="polite">
+        <div class="result-label">Aspect ratio</div>
+        <div id="ratio" class="result-value">–</div>
+        <div id="details" class="muted"></div>
+        <button id="copy" type="button">Copy ratio</button>
+      </section>
+
+      <section class="panel">
+        <h2>Live Shape Visualizer</h2>
+        <p class="muted">See how this ratio looks in real time:</p>
+        <div class="stage">
+          <div id="shape" class="shape"><span id="shapeLabel"></span></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Resize at the same ratio</h2>
+        <p class="muted">
+          Type a new width or height and the other is calculated.
+        </p>
+        <div class="grid">
+          <label
+            >New width (pixels)
+            <input
+              id="newWidth"
+              type="number"
+              min="0"
+              step="any"
+              inputmode="decimal"
+            />
+          </label>
+          <label
+            >New height (pixels)
+            <input
+              id="newHeight"
+              type="number"
+              min="0"
+              step="any"
+              inputmode="decimal"
+            />
+          </label>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
 </html>
